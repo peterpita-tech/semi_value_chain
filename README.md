@@ -1,5 +1,7 @@
 # Taiwan Stock Coverage Database
 
+> 供應鏈資料已併入 [Equity Atlas](https://peterpita-tech.github.io/Peterpita/#/chain)。這裡保留原始報告，不再每天更新股價。
+
 A structured equity research database covering **1,735 Taiwan-listed companies** (TWSE + OTC) across **99 industry sectors**. Each report contains a business overview, supply chain mapping, customer/supplier relationships, and financial data — all cross-referenced through **4,900+ wikilinks** that form a searchable knowledge graph.
 
 ## Why This Exists
